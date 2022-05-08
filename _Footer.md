@@ -1,1 +1,1 @@
-Write by Glory-Day
+Author, <a href="https://github.com/Glory-Day">Glory-Day</a>
