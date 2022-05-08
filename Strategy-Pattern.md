@@ -3,6 +3,6 @@
 
 # UML Diagram
 <div align="center">
-  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy_Pattern/UML_Class_Image_1.png"/>
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy_Pattern/UML_Class_Image_1.PNG/>
 </div>
 
