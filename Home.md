@@ -3,4 +3,4 @@
 </div>
 
 # Index
-- [Strategy Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Strategy-Pattern)
++ `전략 패턴` : [Strategy Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Strategy-Pattern)
