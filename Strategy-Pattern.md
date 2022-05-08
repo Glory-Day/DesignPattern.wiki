@@ -3,7 +3,7 @@
 
 # UML Class
 <div align="center">
-  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy_Pattern/UML_Class_Image_1.PNG" alt=UML_Class_1></img>
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy-Pattern/UML_Class_Image_1.PNG" alt=UML_Class_1></img>
   <p>전략 패턴 UML 클래스</p><br>
 </div>
 
