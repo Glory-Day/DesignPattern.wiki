@@ -1,1 +1,1 @@
-:pushpin: Author, <a href="https://github.com/Glory-Day">Glory-Day</a>
+:sparkles: Author, <a href="https://github.com/Glory-Day">Glory-Day</a>
