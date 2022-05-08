@@ -4,6 +4,11 @@
 # UML Class
 <div align="center">
   <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy_Pattern/UML_Class_Image_1.PNG" alt=UML_Class_1></img>
-  <p>전략 패턴 UML 클래스</p>
+  <p>전략 패턴 UML 클래스</p><br>
 </div>
 
++ `Strategy` : 인터페이스나 추상 클래스로 외부에서 동일한 방식으로 메소드를 호출하는 방법을 명시
++ `ConcreateStrategyA, B` : `Strategy`에서 명시한 메소드를 실제로 구현한 클래스
++ `Context` : `Strategy`를 이용하는 역할. 필요에 따라 동적으로 구체적인 전략을 바꿀 수 있도록 `setter` 속성을 포함
+
+# Example
