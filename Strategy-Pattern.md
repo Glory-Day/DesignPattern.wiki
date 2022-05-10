@@ -57,3 +57,7 @@
 </div>
 
 `Duck` 클래스에 `fly()` 메소드와 `quack()` 메소드 대신 `performFly()` 메소드와 `performQuack()` 메소드를 사용해서 행동을 직접 처리하는 대신 인터페이스로 참조되는 객체에 그 행동을 위임한다.
+
+# Code
++ [C++ Code](https://github.com/Glory-Day/DesignPattern/tree/main/Strategy%20Pattern/Cpp)
++ [C# Code](https://github.com/Glory-Day/DesignPattern/tree/main/Strategy%20Pattern/CSharp)
