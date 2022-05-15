@@ -75,4 +75,19 @@ template <typename T> struct Filter {
 };
 ```
 <br>동일하게 `filter`라는 이름의 함수를 만든다. 이 함수는 전체 항목 집합과 명세를 인자로 받아, 명세에 합치되는 항목을 반환한다.<br>
-<br>이러한 준비를 기반으로 하면 다음과 같이 개선된 필터를 
+<br>이러한 준비를 기반으로 하면 다음과 같이 개선된 필터를 쉽게 구현할 수 있다.
+```cpp
+struct BetterFilter : Filter<Product> {
+    vector<Product*> filter(vector<Product*> items, Specification<Product>& spec) override {
+        vector<Product*> result;
+
+        for (auto& p: items) {
+            if (spec.is_satisfied(p)) {
+                result.push_back(p);
+            }
+        }
+
+        return result;
+    }
+};
+```
