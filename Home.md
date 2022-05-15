@@ -3,7 +3,10 @@
   <h3>Design Pattern <br>Wiki</h3><br>
 </div>
 
-# Index
+# SOLID
++ `단일 책임 원칙` : [Single Responsibility Principal(SRP)](https://github.com/Glory-Day/DesignPattern/wiki/%EB%8B%A8%EC%9D%BC-%EC%B1%85%EC%9E%84-%EC%9B%90%EC%B9%99(SRP))
+
+# Pattern
 + `전략 패턴` : [Strategy Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Strategy-Pattern)
 
 # Reference
