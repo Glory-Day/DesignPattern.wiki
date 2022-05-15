@@ -104,3 +104,19 @@ struct ColorSpecification : Specification<Product> {
     }
 };
 ```
+<br>이러한 명세를 활용하면 주어진 제품 목록을 다음과 같이 필터링할 수 있다.
+```cpp
+Product apple { "Apple",Color::Green,Size::Small };
+Product tree { "Tree",Color::Green,Size::Large };
+Product house { "House",Color::Blue,Size::Large };
+
+vector<Product*> all { &apple,&tree,&house };
+
+BetterFilter bf;
+ColorSpecification green(Color::Green);
+
+auto green_things = bf.filter(all, green);
+for (auto& x: green_thing) {
+    cout << x->name << "is green" << endl;
+}
+```
