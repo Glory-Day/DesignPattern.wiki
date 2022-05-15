@@ -26,8 +26,8 @@ Journal j{"Dear Diary"};
 j.add("I cried today");
 j.add("I ate a bug");
 ```
-<br>이 함수가 Journal 클래스에 포함되는 것은 매우 자연스럽고 상식적이다. <b>왜냐하면 각 항목을 기록할 수 있게 하고 관리할 책임이 메모장에 있기 때문이다.</b><br><br>
-이제 메모장에 영구적으로 파일에 저장하는 기능을 만들기로 했다고 가정한다. 그러면 코드를 다음과 같이 Journal 클래스에 추가할 수 있다.
+<br>이 함수가 `Journal` 클래스에 포함되는 것은 매우 자연스럽고 상식적이다. <b>왜냐하면 각 항목을 기록할 수 있게 하고 관리할 책임이 메모장에 있기 때문이다.</b><br><br>
+이제 메모장에 영구적으로 파일에 저장하는 기능을 만들기로 했다고 가정한다. 그러면 코드를 다음과 같이 `Journal` 클래스에 추가할 수 있다.
 ```cpp
 void Journal::save(const string& filename) {
     ofstream ofs(filename);
