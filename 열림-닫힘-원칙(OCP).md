@@ -91,3 +91,16 @@ struct BetterFilter : Filter<Product> {
     }
 };
 ```
+<br>인자로 전달되는 `Specification<T>`는 타입이 강하게 규정된(가능한 필터 명세 개수가 제한된) `std::function`이라고 볼 수 있다.<br>
+<br>아래는 색상 필터에 대한 명세 `ColorSpecification`의 작성 예이다.
+```cpp
+struct ColorSpecification : Specification<Product> {
+    Color color;
+
+    explicit ColorSpecification(const Color color) : color{color} {}
+
+    bool is_satified(Product* item) override {
+        return item->color == color;
+    }
+};
+```
