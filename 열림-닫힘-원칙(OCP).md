@@ -116,7 +116,43 @@ BetterFilter bf;
 ColorSpecification green(Color::Green);
 
 auto green_things = bf.filter(all, green);
-for (auto& x: green_thing) {
+for (auto& x: green_things) {
     cout << x->name << "is green" << endl;
 }
 ```
+<br>위의 코드는 `사과`와 `나무`를 같은 초록색 제품으로 필터링한다. <b>이러한 방식에서 크기과 색상을 동시에 필터링 조건으로 하는 경우는 복합 명세를 만들어 해결한다.</b><br>
+예를 들어 AND 논리 연산으로 명세를 조합해야 한다면 다음과 같은 복합 명세를 정의하여 이용한다.
+```cpp
+struct AndSpecification : Specification<T> {
+    Specification<T>& first;
+    Specification<T>& second;
+
+    AndSpecification(Specification<T>& first, Specification<T>& second) : first{first}, second{second} {}
+
+    bool is_satified(Product* item) override {
+        return first.is_satified(item) && second.is_satified(item);
+    }
+};
+```
+<br><b>단순한 Specification을 연결하여 복합 조건을 얼마든지 만들 수 있다.</b> 앞서 만든 `green` 명세를 재활용하고 위의 AND 복합 명세를 이용하면 `큰 크기`를 추가 조건으로 넣을 수 있다.
+```cpp
+SizeSpecification large(Size::Large);
+ColorSpecification green(Color::green);
+AndSpecification<Product> green_and_large { large,green };
+
+auto big_green_things = bf.filter(all, green_and_large);
+for (auto& x: big_green_things) {
+    cout << x->name << "is large and green" << endl;
+}
+```
+<br>연산자 오버로딩을 이용하면 훨씬 더 단순해진다.
+```cpp
+template <typename T> struct Specification {
+    virtual bool is_satisfied(T* item) = 0;
+
+    AndSpecification<T> operator &&(Specification&& other) {
+        return AndSpecification<T>(*this, other);
+    }
+};
+```
+<br>위 예시는 `Specification<T>`과 `Filter<T>`를 만들었기 때문에 <b>인터페이스 자체에는 전혀 손을 대지 아니하고도 이들 인터페이스의 구현을 통해 새로운 필터링 방식을 추가할 수 있다.</b>
