@@ -28,6 +28,7 @@ struct IScanner {
 };
 ```
 <br>이제 프린터와 스캐너를 기능적인 필요에 따라서 따로따로 구현할 수 있다.
+```cpp
 struct Printer : IPrinter {
     void print(vector<Document*> docs) override;
 };
@@ -35,6 +36,7 @@ struct Printer : IPrinter {
 struct Scanner : IScanner {
     void scan(vector<Document*> docs) override;
 };
+```
 <br>복합기 전체를 나타내는 `IMachine` 인터페이스는 아래와 같이 앞에 인터페이스들을 조합하여 만들 수 있다.
 ```cpp
 struct IMachine : IPrinter, IScanner /* IFax and so on */ {};
