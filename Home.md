@@ -6,6 +6,9 @@
 # SOLID
 + `단일 책임 원칙` : [Single Responsibility Principal(SRP)](https://github.com/Glory-Day/DesignPattern/wiki/%EB%8B%A8%EC%9D%BC-%EC%B1%85%EC%9E%84-%EC%9B%90%EC%B9%99(SRP))
 + `열림-닫힘 원칙` : [Open-Closed Principal(OCP)](https://github.com/Glory-Day/DesignPattern/wiki/%EC%97%B4%EB%A6%BC-%EB%8B%AB%ED%9E%98-%EC%9B%90%EC%B9%99(OCP))
++ `리스코프 치환 원칙` : [Liskov Substitution Principle(LSP)](https://github.com/Glory-Day/DesignPattern/wiki/%EB%A6%AC%EC%8A%A4%EC%BD%94%ED%94%84-%EC%B9%98%ED%99%98-%EC%9B%90%EC%B9%99(LSP))
++ `인터페이스 분리 원칙` : [Interface Segregation Principle(ISP)](https://github.com/Glory-Day/DesignPattern/wiki/%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%B6%84%EB%A6%AC-%EC%9B%90%EC%B9%99(ISP))
++ `의존성 역전 원칙` : [Dependency Inversion Principle(DIP)](https://github.com/Glory-Day/DesignPattern/wiki/%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%97%AD%EC%A0%84-%EC%9B%90%EC%B9%99(DIP))
 
 # Pattern
 + `전략 패턴` : [Strategy Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Strategy-Pattern)
