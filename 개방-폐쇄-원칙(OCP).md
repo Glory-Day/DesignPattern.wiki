@@ -37,7 +37,7 @@ ProductFilter::Items ProductFilter::by_color(Items items, Color color) {
     return result;
 }
 ```
-<br>이렇게 색상을 기준으로 필터링하는 접근방법은 잘 동작하고 나쁘지 않다. <b>하지만 배포하고 시간이 흐른 뒤, 크기를 기준으로 한 필터링 기능도 구현해 달라는 요구 사항이 들어올 수 있다.</b><br>
+<br>이렇게 색상을 기준으로 필터링하는 접근방법은 잘 동작하고 나쁘지 않다. <b>하지만 배포하고 시간이 흐른 뒤, 크기를 기준으로 한 필터링 기능도 구현해 달라는 요구 사항이 들어올 수 있다.</b><br><br>
 그 요구 사항을 구현하기 위해 `ProductFilter.cpp` 파일을 찾아서 다음과 같은 코드를 추가하고 다시 컴파일한다.
 ```cpp
 ProductFilter::Items ProductFilter::by_size(Items items, Size size) {
@@ -128,7 +128,7 @@ for (auto& x: green_things) {
 }
 ```
 <br>위의 코드는 `사과`와 `나무`를 같은 초록색 제품으로 필터링한다. <b>이러한 방식에서 크기과 색상을 동시에 필터링 조건으로 하는 경우는 복합 명세를 만들어 해결한다.</b><br>
-예를 들어 AND 논리 연산으로 명세를 조합해야 한다면 다음과 같은 복합 명세를 정의하여 이용한다.
+<br>예를 들어 AND 논리 연산으로 명세를 조합해야 한다면 다음과 같은 복합 명세를 정의하여 이용한다.
 ```cpp
 struct AndSpecification : Specification<T> {
     Specification<T>& first;
