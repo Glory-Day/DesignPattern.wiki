@@ -16,5 +16,6 @@
 
 ### Pattern
 + [Strategy Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Strategy-Pattern)
++ [Observer Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Observer-Pattern)
 
 <br>
