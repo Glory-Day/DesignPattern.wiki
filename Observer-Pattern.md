@@ -9,7 +9,7 @@
 
 + `Subject` : 객체에서 관찰자로 등록하거나 탈퇴할 때 사용되는 메소드를 명시
 + `Observer` : 관찰자 클래스가 주제의 상태가 바뀌는지 확인하는 메소드를 명시
-+ `ConcreteSubject` : `Subject`에서 명시한 메소드를 구현한 객체. 상태를 설정하고 알아내기 위해 get/set 메소드가 포함될 수도 있다.
++ `ConcreteSubject` : `Subject`에서 명시한 메소드를 구현한 객체. 상태를 설정하고 알아내기 위해 `get/set` 메소드가 포함될 수도 있다.
 + `ConcreteObserver` : `Observer`에서 명시한 메소드를 구현한 객체. 해당 객체는 특정 `Subject`를 등록해서 관찰할 수 있다.
 
 # Example
