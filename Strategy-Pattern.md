@@ -4,7 +4,7 @@
 # UML Class
 <div align="center">
   <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy%20Pattern/UML_Class_Image_1.png" alt=UML_Class_1></img>
-  <p>전략 패턴 UML 클래스</p><br>
+  <p><b>전략 패턴 UML 클래스</b></p><br>
 </div>
 
 + `Strategy` : 인터페이스나 추상 클래스로 외부에서 동일한 방식으로 메소드를 호출하는 방법을 명시
@@ -14,7 +14,7 @@
 # Example
 <div align="center">
   <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy%20Pattern/UML_Class_Image_2.png" alt=UML_Class_1></img>
-  <p>초기 오리 시뮬레이션 UML 클래스</p><br>
+  <p><b>초기 오리 시뮬레이션 UML 클래스</b></p><br>
 </div>
 
 초기 디자인은 `Duck` 슈퍼 클래스를 만든 다음, 그 클래스를 확장하여 서로 다른 종류의 자식 클래스로 구성되어 있다.
@@ -27,13 +27,13 @@
 1. 상속으로 서브 클래스들에게 날게하는 기능을 추가하는 경우
 <div align="center">
   <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy%20Pattern/UML_Class_Image_3.png" alt=UML_Class_1></img>
-  <p>슈퍼 클래스에 나는 기능을 추가한 UML 클래스</p><br>
+  <p><b>슈퍼 클래스에 나는 기능을 추가한 UML 클래스</b></p><br>
 </div>
 
 2. 인터페이스로 기능을 분리한 다음 서브 클래스들에 추가하는 경우
 <div align="center">
   <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy%20Pattern/UML_Class_Image_4.png" alt=UML_Class_1></img>
-  <p>인터페이스로 기능을 추가한 UML 클래스</p><br>
+  <p><b>인터페이스로 기능을 추가한 UML 클래스</b></p><br>
 </div>
 
 위의 경우들로 문제를 해결하려 할 때 **2가지 문제가 발생한다.**
@@ -46,14 +46,14 @@
 
 <div align="center">
   <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy%20Pattern/UML_Class_Image_5.png" alt=UML_Class_1></img>
-  <p>인터페이스로 기능을 분리하고 행동을 구현한 UML 클래스</p><br>
+  <p><b>인터페이스로 기능을 분리하고 행동을 구현한 UML 클래스</b></p><br>
 </div>
 
 위의 방법으로 디자인하면 다른 형식의 객체에서도 나는 행동과 꽥꽥거리는 행동을 재사용할 수 있다. 그리고 기존의 행동 클래스를 수정하거나 날아다니는 행동을 사용하는 클래스를 전혀 건드리지 않고도 새로운 행동을 추가할 수 있다.
 
 <div align="center">
   <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy%20Pattern/UML_Class_Image_6.png" alt=UML_Class_1></img>
-  <p>행동 클래스를 통합한 UML 클래스</p><br>
+  <p><b>행동 클래스를 통합한 UML 클래스</b></p><br>
 </div>
 
 `Duck` 클래스에 `fly()` 메소드와 `quack()` 메소드 대신 `performFly()` 메소드와 `performQuack()` 메소드를 사용해서 행동을 직접 처리하는 대신 인터페이스로 참조되는 객체에 그 행동을 위임한다.
