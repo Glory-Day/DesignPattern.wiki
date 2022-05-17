@@ -141,7 +141,7 @@ struct AndSpecification : Specification<T> {
     }
 };
 ```
-<br><b>단순한 Specification을 연결하여 복합 조건을 얼마든지 만들 수 있다.</b> 앞서 만든 `green` 명세를 재활용하고 위의 AND 복합 명세를 이용하면 `큰 크기`를 추가 조건으로 넣을 수 있다.
+<br><b>단순한 `Specification`을 연결하여 복합 조건을 얼마든지 만들 수 있다.</b> 앞서 만든 `green` 명세를 재활용하고 위의 AND 복합 명세를 이용하면 `큰 크기`를 추가 조건으로 넣을 수 있다.
 ```cpp
 SizeSpecification large(Size::Large);
 ColorSpecification green(Color::green);
