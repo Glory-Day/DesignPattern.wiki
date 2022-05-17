@@ -41,8 +41,9 @@
 + 서브 클래스 간에 코드가 중복된다.
 
 ## Solution
-> 각 행동은 인터페이스로 표현하고 이런 인터페이스를 사용해서 행동을 구현한다(IFlyBehavior, IQuackBehavior).<br>
-> 나는 행동과 꽥꽥거리는 행동은 `Duck` 클래스에서 구현하지 않는다.
+<b>각 행동은 인터페이스로 표현하고 이런 인터페이스를 사용해서 행동을 구현한다(IFlyBehavior, IQuackBehavior).</b><br>
+
+나는 행동과 꽥꽥거리는 행동은 `Duck` 클래스에서 구현하지 않는다.
 
 <div align="center">
   <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy%20Pattern/UML_Class_Image_5.png" alt=UML_Class_1></img>
