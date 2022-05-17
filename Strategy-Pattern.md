@@ -13,7 +13,7 @@
 
 # Example
 <div align="center">
-  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy%20Pattern/UML_Class_Image_2.png" alt=UML_Class_1></img>
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy%20Pattern/UML_Class_Image_2.png" alt=UML_Class_2></img>
   <p><b>초기 오리 시뮬레이션 UML 클래스</b></p><br>
 </div>
 
@@ -26,13 +26,13 @@
 
 1. 상속으로 서브 클래스들에게 날게하는 기능을 추가하는 경우
 <div align="center">
-  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy%20Pattern/UML_Class_Image_3.png" alt=UML_Class_1></img>
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy%20Pattern/UML_Class_Image_3.png" alt=UML_Class_3></img>
   <p><b>슈퍼 클래스에 나는 기능을 추가한 UML 클래스</b></p><br>
 </div>
 
 2. 인터페이스로 기능을 분리한 다음 서브 클래스들에 추가하는 경우
 <div align="center">
-  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy%20Pattern/UML_Class_Image_4.png" alt=UML_Class_1></img>
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy%20Pattern/UML_Class_Image_4.png" alt=UML_Class_4></img>
   <p><b>인터페이스로 기능을 추가한 UML 클래스</b></p><br>
 </div>
 
@@ -46,14 +46,14 @@
 나는 행동과 꽥꽥거리는 행동은 `Duck` 클래스에서 구현하지 않는다.
 
 <div align="center">
-  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy%20Pattern/UML_Class_Image_5.png" alt=UML_Class_1></img>
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy%20Pattern/UML_Class_Image_5.png" alt=UML_Class_5></img>
   <p><b>인터페이스로 기능을 분리하고 행동을 구현한 UML 클래스</b></p><br>
 </div>
 
 위의 방법으로 디자인하면 다른 형식의 객체에서도 나는 행동과 꽥꽥거리는 행동을 재사용할 수 있다. 그리고 기존의 행동 클래스를 수정하거나 날아다니는 행동을 사용하는 클래스를 전혀 건드리지 않고도 새로운 행동을 추가할 수 있다.
 
 <div align="center">
-  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy%20Pattern/UML_Class_Image_6.png" alt=UML_Class_1></img>
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Strategy%20Pattern/UML_Class_Image_6.png" alt=UML_Class_6></img>
   <p><b>행동 클래스를 통합한 UML 클래스</b></p><br>
 </div>
 
