@@ -22,7 +22,7 @@ public:
     int area() const { return width * height; }
 };
 ```
-<br>이제 직사각형의 특별한 경우인 정사각형을 만든다고 가정한다. <b>이 객체는 가로/세로, get/set 멤버 함수를 모두 오버라이딩한다.</b>
+<br>이제 직사각형의 특별한 경우인 정사각형을 만든다고 가정한다. <b>이 객체는 가로/세로, `get/set` 멤버 함수를 모두 오버라이딩한다.</b>
 ```cpp
 class Square : public Rectangle {
 public:
