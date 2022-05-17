@@ -11,6 +11,9 @@
 + `의존성 역전 원칙` : [Dependency Inversion Principle(DIP)](https://github.com/Glory-Day/DesignPattern/wiki/%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%97%AD%EC%A0%84-%EC%9B%90%EC%B9%99(DIP))
 
 # Pattern
+### 생성 패턴
+### 구조 패턴
+### 행위 패턴
 + `전략 패턴` : [Strategy Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Strategy-Pattern)
 
 # Reference
