@@ -14,9 +14,23 @@
 ---
 
 ### Pattern
-##### 생성 패턴
-##### 구조 패턴
-##### 행위 패턴
-* [Strategy Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Strategy-Pattern)
+<details>
+  <summary><h5>생성 패턴</h5></summary>
+    <div markdown="1">
+    </div>
+</details>
+<details>
+  <summary><h5>구조 패턴</h5></summary>
+    <div markdown="1">
+    </div>
+</details>
+<details>
+  <summary><h5>행위 패턴</h5></summary>
+    <div markdown="1">
+      <ul>
+        <li><a href="https://github.com/Glory-Day/DesignPattern/wiki/Strategy-Pattern">Strategy Pattern</a></li>
+      </ul>
+    </div>
+</details>
 
 <br>
