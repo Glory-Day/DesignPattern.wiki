@@ -14,6 +14,9 @@
 ---
 
 ### Pattern
+##### 생성 패턴
+##### 구조 패턴
+##### 행위 패턴
 * [Strategy Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Strategy-Pattern)
 
 <br>
