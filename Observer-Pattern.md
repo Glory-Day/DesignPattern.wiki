@@ -1,6 +1,9 @@
 # About
 **한 객체의 상태가 바뀌면 그 객체에 의존하는 다른 객체에게 연락이 가고 자동으로 내용이 갱신되는 방식으로 일대다(one-to-many) 의존성을 정의한다.**
 
+## 느슨한 결합(Loose Coupling)
+객체들이 상호작용할 수는 있지만, 서로를 잘 모르는 관계를 의미한다. **시스템을 더욱 유지 할 수 있도록 만들고, 전체 프레임워크를 더욱 안정적으로 만들고 시스템의 유연성을 증가하게 하려는 의도를 가진 포괄적인 개념이다.**
+
 # UML Class
 <div align="center">
   <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Observer%20Pattern/UML_Class_Image_1.png" alt=UML_Class_1></img>
