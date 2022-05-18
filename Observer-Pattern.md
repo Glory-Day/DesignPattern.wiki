@@ -26,7 +26,7 @@
 <br>
 <div align="center">
   <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Observer%20Pattern/UML_Class_Image_2.png" alt=UML_Class_2></img>
-  <p><b>기상 스테이션 UML 클래스</b></p><br>
+  <p><b>기상 스테이션 UML 클래스</b></p>
 </div>
 
 # Code
