@@ -15,6 +15,7 @@
 ---
 
 ### Pattern
++ [Decorator Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Decorator-Pattern)
 + [Strategy Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Strategy-Pattern)
 + [Observer Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Observer-Pattern)
 
