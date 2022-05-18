@@ -13,3 +13,7 @@
 + `ConcreteObserver` : `Observer`에서 명시한 메소드를 구현한 객체. 해당 객체는 특정 `Subject`를 등록해서 관찰할 수 있다.
 
 # Example
+<div align="center">
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Observer%20Pattern/UML_Class_Image_2.png" alt=UML_Class_2></img>
+  <p><b>기상 스테이션 UML 클래스</b></p><br>
+</div>
