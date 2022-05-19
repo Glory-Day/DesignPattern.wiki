@@ -16,6 +16,7 @@
 + `ConcreteObserver` : `Observer`에서 명시한 메소드를 구현한 객체. 해당 객체는 특정 `Subject`를 등록해서 관찰할 수 있다.
 
 # Example
+## Problem
 기상 모니터링 애플리케이션을 만든다고 가정한다. 이 시스템은 기상 스테이션(실제 기상 정보를 수집하는 물리 장비), `WeatherData` 객체(기상 스테이션으로부터 오는 정보를 추적하는 객체), 사용자에게 현재 기상 조건을 보여 주는 디스플레이 장비, 이렇게 3가지 요소로 이루어진다.
 
 구현해야 되는 것을 자세하게 서술하면 아래와 같다.
@@ -27,7 +28,6 @@
   - 기상 예보 디스플레이
 + 디스플레이를 업데이트하도록 `measurementsChanged()` 메소드에 코드를 추가해야 한다.
 
-## Problem
 만약 `measurementsChanged()` 메소드를 아래와 같이 구현한다고 가정한다.
 ```cpp
 WeatherData::void measurementsChanged() {
