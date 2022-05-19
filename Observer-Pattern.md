@@ -26,12 +26,73 @@
   - 가상 통계 디스플레이
   - 기상 예보 디스플레이
 + 디스플레이를 업데이트하도록 `measurementsChanged()` 메소드에 코드를 추가해야 한다.
-<br>
+
+## Problem
+만약 `measurementsChanged()` 메소드를 아래와 같이 구현한다고 가정한다.
+```cpp
+WeatherData::void measurementsChanged() {
+    float temperature = getTemperature();
+    float humidity= getHumidity();
+    float pressure = getPressure();
+
+    currentConditionsDisplay.update(temperature, humidity, pressure);
+    statisticsDisplay.update(temperature, humidity, pressure);
+    forecastDisplay.update(temperature, humidity, pressure);
+}
+```
+<br>위 `measurementsChanged()` 메소드는 `getter` 메소드들을 이용해서 기온, 습도, 기압을 가져오고 각 화면마다 `update()` 메소드를 호출한다.
+
+문제점은 위 코드를 고치지 않는 이상은 다른 디스플레이를 추가하거나 삭제할 수 없다.
+
+## Solution
 <div align="center">
   <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Observer%20Pattern/UML_Class_Image_2.png" alt=UML_Class_2></img>
   <p><b>기상 스테이션 UML 클래스</b></p>
 </div>
 
+바뀔 수 있는 부분은 디스플레이들을 갱신하는 부분이다. 따라서 갱신하는 부분과 화면에 표시하는 부분은 캡슐화한다.
+```cpp
+class IObserver {
+public:
+    virtual void update() = 0;
+};
+```
+```cpp
+class IDisplayElement {
+public:
+    virtual void display() = 0;
+};
+```
+<br>위의 인터페이스로 디스플레이를 구현한다.
+```cpp
+class CurrentConditionsDisplay : public IObserver, IDisplayElement {
+public:
+    void update() override {}
+    void display() override {}
+};
+```
+```cpp
+class StatisticsDisplay : public IObserver, IDisplayElement {
+public:
+    void update() override {}
+    void display() override {}
+};
+```
+```cpp
+class ForecastDisplay : public IObserver, IDisplayElement {
+public:
+    void update() override {}
+    void display() override {}
+};
+```
+```cpp
+class ThirdPartyDisplay : public IObserver, IDisplayElement {
+public:
+    void update() override {}
+    void display() override {}
+};
+```
+<br>이제 디스플레이를 하나 추가하거나 삭제해도 `WeatherData` 클래스를 수정하지 않는다.
 # Code
 + [C++ Code](https://github.com/Glory-Day/DesignPattern/tree/main/Observer%20Pattern/Cpp)
 + [C# Code](https://github.com/Glory-Day/DesignPattern/tree/main/Observer%20Pattern/CSharp)
