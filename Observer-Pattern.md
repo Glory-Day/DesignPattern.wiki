@@ -45,54 +45,34 @@ WeatherData::void measurementsChanged() {
 문제점은 위 코드를 고치지 않는 이상은 다른 디스플레이를 추가하거나 삭제할 수 없다.
 
 ## Solution
+바뀌는 부분인 갱신되는 부분을 캡슐화한다.
 <div align="center">
   <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Observer%20Pattern/UML_Class_Image_2.png" alt=UML_Class_2></img>
-  <p><b>기상 스테이션 UML 클래스</b></p>
+  <p><b>WeatherData UML 클래스</b></p><br>
 </div>
 
-바뀔 수 있는 부분은 디스플레이들을 갱신하는 부분이다. 따라서 갱신하는 부분과 화면에 표시하는 부분은 캡슐화한다.
-```cpp
-class IObserver {
-public:
-    virtual void update() = 0;
-};
-```
-```cpp
-class IDisplayElement {
-public:
-    virtual void display() = 0;
-};
-```
-<br>위의 인터페이스로 디스플레이를 구현한다.
-```cpp
-class CurrentConditionsDisplay : public IObserver, IDisplayElement {
-public:
-    void update() override {}
-    void display() override {}
-};
-```
-```cpp
-class StatisticsDisplay : public IObserver, IDisplayElement {
-public:
-    void update() override {}
-    void display() override {}
-};
-```
-```cpp
-class ForecastDisplay : public IObserver, IDisplayElement {
-public:
-    void update() override {}
-    void display() override {}
-};
-```
-```cpp
-class ThirdPartyDisplay : public IObserver, IDisplayElement {
-public:
-    void update() override {}
-    void display() override {}
-};
-```
-<br>이제 디스플레이를 하나 추가하거나 삭제해도 `WeatherData` 클래스를 수정하지 않는다.
+`ISubject` 인터페이스에는 3가지 메소드가 있다. 기능을 살펴보면 다음과 같다.
++ `registerObserver` : 주어진 `IObserver` 객체를 추가하는 메소드. 관찰자를 등록하는 기능을 한다.
++ `removeObserver` : 주어진 `IObserver` 객체를 삭제하는 메소드. 관찰자를 해제하는 기능을 한다.
++ `notifyObserver` : `IObserver` 객체들을 갱신하는 메소드. 등록되어 있는 관찰자의 `update()` 메소드를 호출한다.
+
+`WeatherData`에 `ISubject`의 기능을 구현한다. 이로써 `WeatherData`는 측정값(온도, 습도, 기압)이 바뀔 때 마다 디스플레이에게 알려준다.
+
+또 다른 바뀌는 부분인 화면에 표시하는 부분을 캡슐화한다.
+<div align="center">
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Observer%20Pattern/UML_Class_Image_3.png" alt=UML_Class_2></img>
+  <p><b>디스플레이 UML 클래스</b></p><br>
+</div>
+
+디스플레이들은 측정값(온도, 습도, 기압)이 바뀔 때 마다 화면에 측정값(온도, 습도, 기압)을 바꿔야한다. `IObserver`의 `update()` 메소드는 `WeatherData`에서 측정값(온도, 습도, 기압)이 바뀔 때 마다 호출된다.
+
+아래는 최종적인 기상 스테이션의 구조이다.
+<div align="center">
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Observer%20Pattern/UML_Class_Image_4.png" alt=UML_Class_2></img>
+  <p><b>기상 스테이션 UML 클래스</b></p><br>
+</div>
+
+<br>이제 디스플레이를 하나 추가하거나 삭제해도 `WeatherData` 클래스를 수정하지 않고, 디스플레이는 바뀐 정보를 갱신 받을 수 있다.
 # Code
 + [C++ Code](https://github.com/Glory-Day/DesignPattern/tree/main/Observer%20Pattern/Cpp)
 + [C# Code](https://github.com/Glory-Day/DesignPattern/tree/main/Observer%20Pattern/CSharp)
