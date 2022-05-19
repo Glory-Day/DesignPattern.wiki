@@ -72,7 +72,7 @@ WeatherData::void measurementsChanged() {
   <p><b>기상 스테이션 UML 클래스</b></p><br>
 </div>
 
-<br>이제 디스플레이를 하나 추가하거나 삭제해도 `WeatherData` 클래스를 수정하지 않고, 디스플레이는 바뀐 정보를 갱신 받을 수 있다.
+이제 디스플레이를 하나 추가하거나 삭제해도 `WeatherData` 클래스를 수정하지 않고, 디스플레이는 바뀐 정보를 갱신 받을 수 있다.
 # Code
 + [C++ Code](https://github.com/Glory-Day/DesignPattern/tree/main/Observer%20Pattern/Cpp)
 + [C# Code](https://github.com/Glory-Day/DesignPattern/tree/main/Observer%20Pattern/CSharp)
