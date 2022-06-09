@@ -3,6 +3,11 @@
 
 # UML Class
 
+<div align="center">
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Decorator%20Pattern/UML_Class_Image_1.png" alt=UML_Class_1></img>
+  <p><b>데코레이터 패턴 UML 클래스</b></p><br>
+</div>
+
 + `Component` : 기본 기능을 뜻하는 `ConcreteComponent`와 추가 기능을 뜻하는 `Decorator`의 공통 기능을 정의. 즉, 클라이언트는 `Component`를 통해 실제 객체를 사용한다.
 + `ConcreteComponent` : 기본 기능을 구현하는 클래스.
 + `Decorator` : 많은 수가 존재하는 구체적인 `Decorator`의 공통 기능을 제공.
@@ -16,5 +21,15 @@
 
 # Example
 ## problem
+
+<div align="center">
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Decorator%20Pattern/UML_Class_Image_2.png" alt=UML_Class_1></img>
+  <p><b></b></p><br>
+</div>
+
+<div align="center">
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Decorator%20Pattern/UML_Class_Image_3.png" alt=UML_Class_1></img>
+  <p><b></b></p><br>
+</div>
 
 ## Solution
