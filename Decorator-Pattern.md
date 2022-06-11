@@ -27,18 +27,27 @@
   <p><b>커피 음료 UML 클래스</b></p><br>
 </div>
 
-커피 클래스들은 `Beverage` 클래스를 상속 받아서 `cost()`를 각각 가격에 맞추어 구현하는 구조이다.
+`Beverage` 클래스는 음료를 나타내는 추상 클래스이며, 커피 클래스들은 `Beverage` 클래스를 상속 받아서 `cost()`를 각각 가격에 맞추어 구현하는 구조이다.
 
 <div align="center">
   <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Decorator%20Pattern/UML_Class_Image_3.png" alt=UML_Class_3></img>
   <p><b>새롭게 커피 음료들을 추가하는 경우의 UML 클래스</b></p><br>
 </div>
 
+고객은 커피를 주문할 때 우유나 두유, 모카나 휘핑크림을 추가하기도 한다. 따라서 위와 같은 구조로 커피 음료들을 구성한다.
 커피의 종류가 별로 없는 경우에는 상관없지만, 커피의 종류가 계속 추가되는 경우에는 위 UML처럼 새로운 커피 클래스를 계속 작성해서 추가해줘야한다.
 
 <div align="center">
   <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Decorator%20Pattern/UML_Class_Image_4.png" alt=UML_Class_4></img>
-  <p><b>재료들을 추가하는 경우의 UML 클래스</b></p><br>
+  <p><b>첨가물들을 추가하는 경우의 UML 클래스</b></p><br>
 </div>
+
+위의 경우 너무 많은 클래스를 생성하게 되는 문제점을 가지고 있다. 따라서 첨가물의 유무에 따라 커피의 종류와 가격을 정하도록 `Beverage` 클래스에 재료와 관련된 메소드를 구현하고 상속받는 클래스마다 첨가물의 유무를 반환하는 형식으로 구조를 만들었다.
+
+위와 같은 구조는 다음과 같은 문제에 직면하게 된다.
++ 첨가물 가격이 바뀔 때마다 기존 코드를 수정해야 한다.
++ 첨가물의 종류가 많아지면 새로운 메소드를 추가해야 하고, 슈퍼클래스의 `cost()` 메소드도 수정해야 한다.
++ 만약 새로운 음료에, 첨가물이 들어가면 안되는 경우에 첨가물 관련 메소드를 그대로 상속 받는다.
++ 첨가물을 두 번 이상 첨가하는 음료의 경우에 문제가 발생한다.
 
 ## Solution
