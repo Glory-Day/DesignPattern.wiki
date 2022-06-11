@@ -23,13 +23,22 @@
 ## problem
 
 <div align="center">
-  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Decorator%20Pattern/UML_Class_Image_2.png" alt=UML_Class_1></img>
-  <p><b></b></p><br>
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Decorator%20Pattern/UML_Class_Image_2.png" alt=UML_Class_2></img>
+  <p><b>커피 음료 UML 클래스</b></p><br>
 </div>
 
+커피 클래스들은 `Beverage` 클래스를 상속 받아서 `cost()`를 각각 가격에 맞추어 구현하는 구조이다.
+
 <div align="center">
-  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Decorator%20Pattern/UML_Class_Image_3.png" alt=UML_Class_1></img>
-  <p><b></b></p><br>
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Decorator%20Pattern/UML_Class_Image_3.png" alt=UML_Class_3></img>
+  <p><b>새롭게 커피 음료들을 추가하는 경우의 UML 클래스</b></p><br>
+</div>
+
+커피의 종류가 별로 없는 경우에는 상관없지만, 커피의 종류가 계속 추가되는 경우에는 위 UML처럼 새로운 커피 클래스를 계속 작성해서 추가해줘야한다.
+
+<div align="center">
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Decorator%20Pattern/UML_Class_Image_4.png" alt=UML_Class_4></img>
+  <p><b>재료들을 추가하는 경우의 UML 클래스</b></p><br>
 </div>
 
 ## Solution
