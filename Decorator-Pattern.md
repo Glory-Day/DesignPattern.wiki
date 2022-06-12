@@ -56,4 +56,21 @@
   <p><b>데코레이터 패턴을 적용한 UML 클래스</b></p><br>
 </div>
 
+커피 클래스들과 `CondimentDecoretor` 클래스는 `Beverage` 클래스를 상속받고, 또한 첨가물 클래스들은 `CondimentDecoretor` 클래스를 상속받는다.<br>
+`CondimentDecoretor` 클래스의 필드에는 `Beverage` 타입의 변수가 들어있는데, 이 변수를 이용해 아래 첨가물들의 메소드 `getDescription()`, `cost()`는 다음과 같이 작성된다.
+
+```cpp
+string getDescription() {
+	return beverage->getDescription() + " + 첨가물 이름";
+}
+
+double cost() {
+	return beverage->cost() + 첨가물 가격;
+}
+```
+
+커피 객체를 먼저 생성한 다음, 첨가물 객체의 생성자에 생성한 커피 객체를 넣어주면 해당 첨가물 객체에서 `getDescription()`, `cost()` 메소드를 불러올 때, 추가된 값으로 반환된다.
+
 ## Code
++ [C++ Code](https://github.com/Glory-Day/DesignPattern/tree/main/Patterns/Decorator%20Pattern/Cpp)
++ [C# Code](https://github.com/Glory-Day/DesignPattern/tree/main/Patterns/Decorator%20Pattern/CSharp)
