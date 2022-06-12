@@ -56,8 +56,8 @@
   <p><b>데코레이터 패턴을 적용한 UML 클래스</b></p><br>
 </div>
 
-커피 클래스들과 `CondimentDecoretor` 클래스는 `Beverage` 클래스를 상속받고, 또한 첨가물 클래스들은 `CondimentDecoretor` 클래스를 상속받는다.<br>
-`CondimentDecoretor` 클래스의 필드에는 `Beverage` 타입의 변수가 들어있는데, 이 변수를 이용해 아래 첨가물들의 메소드 `getDescription()`, `cost()`는 다음과 같이 작성된다.
+커피 클래스들과 `CondimentDecorator` 클래스는 `Beverage` 클래스를 상속받고, 또한 첨가물 클래스들은 `CondimentDecorator` 클래스를 상속받는다.<br>
+`CondimentDecorator` 클래스의 필드에는 `Beverage` 타입의 변수가 들어있는데, 이 변수를 이용해 아래 첨가물들의 메소드 `getDescription()`, `cost()`는 다음과 같이 작성된다.
 
 ```cpp
 string getDescription() {
