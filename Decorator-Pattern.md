@@ -61,11 +61,11 @@
 
 ```cpp
 string getDescription() {
-	return beverage->getDescription() + " + 첨가물 이름";
+    return beverage->getDescription() + " + 첨가물 이름";
 }
 
 double cost() {
-	return beverage->cost() + 첨가물 가격;
+    return beverage->cost() + 첨가물 가격;
 }
 ```
 
