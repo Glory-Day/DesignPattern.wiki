@@ -13,6 +13,7 @@
 # Pattern
 ### 생성 패턴
 ### 구조 패턴
++ `데코레이터 패턴` : [Decorator Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Decorator-Pattern)
 ### 행위 패턴
 + `관찰자 패턴` : [Observer Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Observer-Pattern)
 + `전략 패턴` : [Strategy Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Strategy-Pattern)
