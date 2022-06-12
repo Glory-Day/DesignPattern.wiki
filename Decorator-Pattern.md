@@ -71,6 +71,6 @@ double cost() {
 
 커피 객체를 먼저 생성한 다음, 첨가물 객체의 생성자에 생성한 커피 객체를 넣어주면 해당 첨가물 객체에서 `getDescription()`, `cost()` 메소드를 불러올 때, 추가된 값으로 반환된다.
 
-## Code
+# Code
 + [C++ Code](https://github.com/Glory-Day/DesignPattern/tree/main/Patterns/Decorator%20Pattern/Cpp)
 + [C# Code](https://github.com/Glory-Day/DesignPattern/tree/main/Patterns/Decorator%20Pattern/CSharp)
