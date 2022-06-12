@@ -51,3 +51,9 @@
 + 첨가물을 두 번 이상 첨가하는 음료의 경우에 문제가 발생한다.
 
 ## Solution
+<div align="center">
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Decorator%20Pattern/UML_Class_Image_5.png" alt=UML_Class_5></img>
+  <p><b>데코레이터 패턴을 적용한 UML 클래스</b></p><br>
+</div>
+
+## Code
