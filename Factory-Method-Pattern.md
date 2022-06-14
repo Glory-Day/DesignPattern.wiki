@@ -3,7 +3,6 @@
 즉, 객체의 생성 코드를 별도의 클래스/메소드로 분리함으로써 객체 생성의 변화에 대비하는데 유용하다.
 
 # UML Class
-
 <div align="center">
   <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Factory%20Method%20Pattern/UML_Class_Image_1.png" alt=UML_Class_1></img>
   <p><b>팩토리 메소드 패턴 UML 클래스</b></p><br>
@@ -66,8 +65,12 @@ chicagoStore->orderPizza("veggie");
 문제는 각 피자를 만드는 방법이 다른 것에서 시작된다. 위의 객체에는 유연성이 전혀 없다.<br>
 피자 가게와 피자 만드는 방법을 하나로 묶는 좋은 방법이 필요하다.
 
-
 ## Solution
+<div align="center">
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Factory%20Method%20Pattern/UML_Class_Image_3.png" alt=UML_Class_3></img>
+  <p><b>개선된 피자 가게 UML 클래스</b></p><br>
+</div>
+
 # Code
 + [C++ Code](https://github.com/Glory-Day/DesignPattern/tree/main/Patterns/Factory%20Method%20Pattern/Cpp)
 + [C# Code](https://github.com/Glory-Day/DesignPattern/tree/main/Patterns/Factory%20Method%20Pattern/CSharp)
