@@ -18,3 +18,5 @@
 ## Problem
 ## Solution
 # Code
++ [C++ Code](https://github.com/Glory-Day/DesignPattern/tree/main/Patterns/Factory%20Method%20Pattern/Cpp)
++ [C# Code](https://github.com/Glory-Day/DesignPattern/tree/main/Patterns/Factory%20Method%20Pattern/CSharp)
