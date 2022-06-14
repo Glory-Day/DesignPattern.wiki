@@ -71,6 +71,9 @@ chicagoStore->orderPizza("veggie");
   <p><b>개선된 피자 가게 UML 클래스</b></p><br>
 </div>
 
+`PizzaStore` 클래스의 `createPizza()` 메소드를 추상메소드로 선언한다. 이제 각 지역마다 `createPizza()` 메소드를 구현해서 생성하는 객체를 다르게 할 수 있다.<br>
+`orderPizza()` 메소드는 `PizzaStore` 클래스 내에 구현이 되어있다. 또한 어떤 종류의 피자를 받는지는 `orderPizza()` 메소드는 확인할 수 없다. 피자의 종류는 어떤 서브 클래스를 선택했는지에 결정이 되고, `orderPizza()` 메소드는 그저 피자를 제조하는 역할만 담당한다.
+
 # Code
 + [C++ Code](https://github.com/Glory-Day/DesignPattern/tree/main/Patterns/Factory%20Method%20Pattern/Cpp)
 + [C# Code](https://github.com/Glory-Day/DesignPattern/tree/main/Patterns/Factory%20Method%20Pattern/CSharp)
