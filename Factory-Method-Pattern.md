@@ -16,6 +16,57 @@
 
 # Example
 ## Problem
+피자 가게를 운영하는 객체를 구현하려 한다. 피자 가게에는 여러 피자를 판매한다.
+```cpp
+Pizza* orderPizza(string pizza) {
+    Pizza* pizza;
+
+    if (type == "cheese") {
+        pizza = new CheesePizza();
+    }
+    else if (type == "cheese") {
+        pizza = new CheesePizza();
+    }
+    else if (type == "pepperoni") {
+        pizza = new PepperoniPizza();
+    }
+    else if (type == "clam") {
+        pizza = new ClamPizza();
+    }
+    else if (type == "veggie") {
+        pizza = new VeggiePizza();
+    }
+
+    pizza.prepare();
+    pizza.bake();
+    pizza.cut();
+    pizza.box();
+
+    return pizza;
+}
+```
+`orderPizza()` 메소드의 가장 큰 문제점은 인스턴스를 만드는 구상 클래스를 선택하는 부분이다. 위 부분 때문에 상황이 변화면 코드를 변경해야 한다.<br>
+따라서 위 부분을 캡슐화해야 한다.
+
+<div align="center">
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Factory%20Method%20Pattern/UML_Class_Image_2.png" alt=UML_Class_2></img>
+  <p><b>간단한 팩토리 UML 클래스</b></p><br>
+</div>
+
+위의 피자 가게를 각각 뉴욕과 시카고에 지점을 놓는다 가정한다. 각 지역마다 고유의 스타일의 피자를 만드는 방법이 있다.
+```cpp
+NYPizzaFactory* nyFactory = new NYPizzaFactory();
+PizzaStore* nyStore = new PizzaStore(nyFactory);
+nyStore->orderPizza("veggie");
+
+ChicagoPizzaFactory* chicagoFactory = new ChicagoPizzaFactory();
+PizzaStore* chicagoStore = new PizzaStore(chicagoFactory);
+chicagoStore->orderPizza("veggie");
+```
+문제는 각 피자를 만드는 방법이 다른 것에서 시작된다. 위의 객체에는 유연성이 전혀 없다.<br>
+피자 가게와 피자 만드는 방법을 하나로 묶는 좋은 방법이 필요하다.
+
+
 ## Solution
 # Code
 + [C++ Code](https://github.com/Glory-Day/DesignPattern/tree/main/Patterns/Factory%20Method%20Pattern/Cpp)
