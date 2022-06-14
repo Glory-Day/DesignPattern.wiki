@@ -13,7 +13,7 @@
 # Pattern
 ### 생성 패턴
 + `추상 팩토리 패턴` : [Abstract Factory Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Abstract-Factory-Pattern)
-+ `팩토리 패턴` : [Factory Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Factory-Pattern)
++ `팩토리 메소드 패턴` : [Factory Method Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Factory-Method-Pattern)
 ### 구조 패턴
 + `데코레이터 패턴` : [Decorator Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Decorator-Pattern)
 ### 행위 패턴
