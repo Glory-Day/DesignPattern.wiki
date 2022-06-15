@@ -20,8 +20,6 @@
 생성자에서 필드에 대한 객체를 생성하는 경우이다. 전체 객체의 라이프 타임과 부분 객체의 라이프 타임은 의존적이다. 즉, 전체 객체가 없어지면 부분 객체도 없어진다.
 
 # Example
-## problem
-
 <div align="center">
   <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Decorator%20Pattern/UML_Class_Image_2.png" alt=UML_Class_2></img>
   <p><b>커피 음료 UML 클래스</b></p><br>
@@ -35,6 +33,8 @@
 </div>
 
 고객은 커피를 주문할 때 우유나 두유, 모카나 휘핑크림을 추가하기도 한다. 따라서 위와 같은 구조로 커피 음료들을 구성한다.
+
+## problem
 커피의 종류가 별로 없는 경우에는 상관없지만, 커피의 종류가 계속 추가되는 경우에는 위 UML처럼 새로운 커피 클래스를 계속 작성해서 추가해줘야한다.
 
 <div align="center">
