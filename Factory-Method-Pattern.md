@@ -14,7 +14,6 @@
 + `ConcreteProduct` : 구체적으로 객체가 생성되는 클래스.
 
 # Example
-## Problem
 피자 가게를 운영하는 객체를 구현하려 한다. 피자 가게에는 여러 피자를 판매한다.
 ```cpp
 Pizza* orderPizza(string pizza) {
@@ -44,6 +43,8 @@ Pizza* orderPizza(string pizza) {
     return pizza;
 }
 ```
+
+## Problem
 `orderPizza()` 메소드의 가장 큰 문제점은 인스턴스를 만드는 구상 클래스를 선택하는 부분이다. 위 부분 때문에 상황이 변화면 코드를 변경해야 한다.<br>
 따라서 위 부분을 캡슐화해야 한다.
 
