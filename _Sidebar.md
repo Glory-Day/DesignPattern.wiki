@@ -15,6 +15,7 @@
 ---
 
 ### Pattern
++ [Abstract Factory Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Abstract-Factory-Pattern)
 + [Factory Method Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Factory-Method-Pattern)
 + [Decorator Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Decorator-Pattern)
 + [Strategy Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Strategy-Pattern)
