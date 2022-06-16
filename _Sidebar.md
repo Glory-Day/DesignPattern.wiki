@@ -16,8 +16,12 @@
 
 ### Pattern
 + [Abstract Factory Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Abstract-Factory-Pattern)
-+ [Factory Method Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Factory-Method-Pattern)
++ [Adapter Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Adapter-Pattern)
++ [Command Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Command-Pattern)
 + [Decorator Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Decorator-Pattern)
++ [Facade Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Facade-Pattern)
++ [Factory Method Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Factory-Method-Pattern)
++ [Singleton Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Singleton-Pattern)
 + [Strategy Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Strategy-Pattern)
 + [Observer Pattern](https://github.com/Glory-Day/DesignPattern/wiki/Observer-Pattern)
 
