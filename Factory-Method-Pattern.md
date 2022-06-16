@@ -4,7 +4,7 @@
 
 # UML Class
 <div align="center">
-  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Abstract%20Factory%20Method/UML_Class_Image_1.png" alt=UML_Class_1></img>
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Factory%20Method%20Pattern/UML_Class_Image_1.png" alt=UML_Class_1></img>
   <p><b>팩토리 메소드 패턴 UML 클래스</b></p><br>
 </div>
 
