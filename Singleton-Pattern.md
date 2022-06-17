@@ -135,4 +135,9 @@ public:
 
 위 방식이 가능한 이유는 컴파일러는 전역 객체 소멸 시 해당 메모리를 초기화 하지 않기 때문에 메모리를 재사용하여 객체의 생성자만 다시 호출하면 객체를 재사용할 수 있기 때문이다. 그 후, `atexit()` 메소드에 `Destroy()`를 `Callback`으로 등록했기 때문에 프로그램 종료시에 `Singleton` 객체의 소멸자를 이용해 리소스를 해제를 할 수 있게 된다.
 
+### Mutex
+멀티스레드 환경에서 스레드가 동시에 접근해서 객체가 이상하게 될 가능성이 있다. 따라서 `Mutex`를 이용해서 한 스레드가 점유하면 다른 스레드는 대기하는 방식으로 구현하여 동시성 문제를 해결할 수 있다.
+
 # Code
++ [C++ Code](https://github.com/Glory-Day/DesignPattern/tree/main/Patterns/Singleton%20Pattern/Cpp)
++ [C# Code](https://github.com/Glory-Day/DesignPattern/tree/main/Patterns/Singleton%20Pattern/CSharp)
