@@ -44,9 +44,9 @@ class Singleton {
 private:
     static Singleton* _instance;
 
-    Singleton() {}
-    Singleton(const Singleton& other) {}
-    ~Singleton() {}
+    Singleton();
+    Singleton(const Singleton& other);
+    ~Singleton();
 
     friend Destroyer;
 
@@ -71,9 +71,9 @@ static class Destroyer {
 ```cpp
 class Singleton {
 private:
-    Singleton() {}
-    Singleton(const Singleton& other) {}
-    ~Singleton() {}
+    Singleton();
+    Singleton(const Singleton& other);
+    ~Singleton();
 
 public:
     static Singleton& getInstance() {
@@ -90,6 +90,49 @@ public:
 단점은 소멸 순서도 명시되지 않았기 때문에 어떤 전역 객체가 소멸자에서 저 싱글톤 객체를 사용하려 할 때, 싱글톤 객체가 먼저 소멸했다면 문제가 발생하게 된다.
 
 ### Phoenix Singleton
+```cpp
+class Singleton {
+private:
+    static bool isDestroyed;
+    static Singleton* pInstance;
 
+    Singleton();
+    Singleton(const Singleton& other);
+    ~Singleton() {
+        isDestroyed = true;
+    }
+
+    static void create() {
+        static Singleton instance;
+        pInstance = &instance;
+    }
+
+    static void destroy() {
+        pInstance->~Singleton();
+    }
+
+public:
+    static Singleton& getInstance() {
+        if (isDestroyed) {
+            new(pInstance) Singleton;
+            atexit(Destroy);
+            isDestroy = false;
+        }
+        else if (pInstance == nullptr) {
+            create();
+        }
+
+        return *pInstance;
+    }
+};
+```
+
+정적 객체가 소멸되면 `~Singleton()`에 의해서 `isDestroyed` 변수가 `true`가 되면서 현재 소멸 정보를 알려준다.
+
+그 다음, 소멸 후 `getInstance()` 메소드를 통해서 재 호출 시, `isDestroyed` 변수를 `false`로 바꿔줌으로써 삭제가 되지 않았다고 알려준다.
+
+즉, 참조할 때 `replacement new`를 이용하여 해당 객체의 생성자를 다시 호출해서 재생성하는 방식이다.
+
+위 방식이 가능한 이유는 컴파일러는 전역 객체 소멸 시 해당 메모리를 초기화 하지 않기 때문에 메모리를 재사용하여 객체의 생성자만 다시 호출하면 객체를 재사용할 수 있기 때문이다. 그 후, `atexit()` 메소드에 `Destroy()`를 `Callback`으로 등록했기 때문에 프로그램 종료시에 `Singleton` 객체의 소멸자를 이용해 리소스를 해제를 할 수 있게 된다.
 
 # Code
