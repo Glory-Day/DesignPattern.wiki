@@ -35,7 +35,7 @@ public:
 ## Problem
 위 싱글톤 클래스는 다음과 같은 문제를 가진다.
 + 정적 객체이기 때문에, 다른 전역 혹은 정적 객체의 생성자에서 참조하고 싶은 경우 문제가 발생한다. 이유는 C++ 표준에서는 정적, 전역 객체들의 생성, 소멸 순서가 명확히 정의되지 않기 때문이다.
-+ 최초에 두 개의 `Thread`가 연속으로 `getInstance()`를 호출했을때 `_instance`의 `NULL` 체크에서 두 `Thread`가 모두 `NULL`이 될 가능성이 있다.
++ 최초에 두 개의 `Thread`가 연속으로 `getInstance()`를 호출했을때 `_instance`의 `NULL` 체크에서 두 `Thread`가 모두 `NULL`이 될 가능성이 있다. (동시성 문제)
 
 ## Solution
 ### Dynamic Singleton
