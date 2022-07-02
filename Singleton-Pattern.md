@@ -7,9 +7,9 @@
   <p><b>추상 팩토리 패턴 UML 클래스</b></p><br>
 </div>
 
-+ `instance` : 생성된 객체 인스턴스.
-+ `Singleton()` : 객체를 생성하는 생성자.
-+ `getInstance()` : 객체를 반환하는 메소드.
++ `instance` : 생성된 객체 인스턴스
++ `Singleton()` : 객체를 생성하는 생성자
++ `getInstance()` : 객체를 반환하는 메소드
 
 # Example
 기본적인 싱글톤이다.
