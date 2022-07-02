@@ -34,7 +34,7 @@ public:
 
 ## Problem
 위 싱글톤 클래스는 다음과 같은 문제를 가진다.
-+ 정적 객체이기 때문에, 다른 전역 객체의 생성자에서 참조하고 싶은 경우 문제가 발생한다. 이유는 C++ 표준에서는 전역 객체들의 생성, 소멸 순서가 명확히 정의되지 않기 때문이다.
++ 정적 객체이기 때문에, 다른 전역 혹은 정적 객체의 생성자에서 참조하고 싶은 경우 문제가 발생한다. 이유는 C++ 표준에서는 정적, 전역 객체들의 생성, 소멸 순서가 명확히 정의되지 않기 때문이다.
 + 최초에 두 개의 `Thread`가 연속으로 `getInstance()`를 호출했을때 `_instance`의 `NULL` 체크에서 두 `Thread`가 모두 `NULL`이 될 가능성이 있다.
 
 ## Solution
@@ -63,9 +63,9 @@ static class Destroyer {
     }
 };
 ```
-최초 `getInstance()` 메소드가 호출될 때 `_instance`가 `NULL`일 경우 생성을 하는 `Lazy Initialization` 방식을 사용한 싱글톤 패턴이다.
+최초 `getInstance()` 메소드가 호출될 때 `_instance`가 `NULL`일 경우 생성을 하는 `Lazy Initialization` 방식을 사용하여 정적 객체의 생성 순서 문제를 해결한 싱글톤 패턴이다.
 
-하지만 `friend` 키워드는 정보 은닉을 깨버리는 행위임으로, 객체 지향적이지 않다.
+하지만 `friend` 키워드는 정보 은닉을 깨버리는 행위임으로, 객체 지향적이지 않다는 단점이 있다.
 
 ### Static Local Singleton
 ```cpp
