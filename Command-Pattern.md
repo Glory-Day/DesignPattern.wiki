@@ -1,5 +1,27 @@
 # About
+**실행될 기능을 캡슐화함으로써 주어진 여러 기능을 실행할 수 있는 재사용성이 높은 클래스로 설계하는 패턴.** 즉 이벤트가 발생했을 때 실행될 기능이 다양하면서도 변경이 필요한 경우에 이벤트를 발생시키는 클래스를 변경하지 않고 재사용할 때 유용하다.
+
 # UML Class
+<div align="center">
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Command%20Pattern/UML_Class_Image_1.png" alt=UML_Class_1></img>
+  <p><b>커맨드 패턴 UML 클래스</b></p><br>
+</div>
+
+실행될 기능을 캡슐화함으로써 기능의 실행을 요구하는 `Invorker` 클래스와 실제 기능을 실행하는 `Receiver` 클래스 사이의 의존성을 제거한다. **따라서 실행될 기능의 변경에도 `Receiver` 클래스를 수정없이 그대로 사용할 수 있도록 해준다.**
+
++ `Command`
+  + 실행될 기능에 대한 인터페이스
+  + 실행될 기능을 `execute()` 메소드로 선언
+  + 실행된 기능을 되돌리는 `undo()` 메소드를 추가할 수 있다.
++ `ConcreteCommand`
+  + 실제로 실행되는 기능을 구현
+  + 즉, `Command` 인터페이스를 구현하는 클래스
++ `Invoker`
+  + 기능의 실행을 요청하는 호출자 클래스
++ `Receiver`
+  + `ConcreteCommand`에서 `execute()` 메소드를 구현할 때 필요한 클래스
+  + 즉, `ConcreteCommand`의 기능을 실행하기 위해 사용하는 수신자 클래스
+
 # Example
 ## Problem
 ## Solution
