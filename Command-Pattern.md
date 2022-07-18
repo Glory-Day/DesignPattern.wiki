@@ -26,5 +26,17 @@
 어느 회사에서 개발 중인 최신형 리모컨 시제품이 있다. 이 리모컨에는 프로그래밍이 가능한 7개의 `ON/Off` 버튼이 있고, 작업 취소 버튼도 있다. 또한 조명, 욕조, 오디오 등 여러가지 장비를 제어할 수 있는 클래스들도 있다.
 
 ## Problem
+<div align="center">
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Command%20Pattern/UML_Class_Image_2.png" alt=UML_Class_1></img>
+  <p><b>제어해야 하는 객체의 UML 클래스</b></p><br>
+</div>
+
+제어해야 하는 객체의 인터페이스들이 공통적이지 않고, 앞으로 이런 클래스들이 더 추가될 수도 있다. 
+
 ## Solution
+<div align="center">
+  <img src="https://github.com/Glory-Day/DesignPattern/blob/main/Resources/Command%20Pattern/UML_Class_Image_3.png" alt=UML_Class_1></img>
+  <p><b>커맨드 패턴 UML 클래스</b></p><br>
+</div>
+
 # Code
